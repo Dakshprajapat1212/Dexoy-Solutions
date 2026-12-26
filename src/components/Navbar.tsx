@@ -41,14 +41,16 @@ export const Navbar: React.FC = () => {
           whileHover={{ scale: 1.01 }}
           whileTap={{ scale: 0.98 }}
         >
-          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-800 to-teal-950 text-white flex items-center justify-center font-bold text-sm tracking-tight shadow-sm shadow-emerald-900/20">
-            DX
-          </div>
+          <img
+            src="/dexoy-mark.png"
+            alt={`${siteConfig.companyName} logo mark`}
+            className="w-10 h-10 object-contain shrink-0 drop-shadow-[0_1px_2px_rgba(15,23,42,0.08)]"
+          />
           <div className="flex flex-col">
             <span className="font-display-lg text-[17px] text-slate-900 font-bold tracking-tight leading-none">
               {siteConfig.companyName}
             </span>
-            <span className="font-mono text-[10px] text-emerald-800 font-semibold uppercase tracking-widest leading-tight mt-0.5">
+            <span className="font-mono text-[10px] text-blue-700 font-semibold uppercase tracking-widest leading-tight mt-0.5">
               Technology Solutions
             </span>
           </div>

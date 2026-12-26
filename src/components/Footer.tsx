@@ -10,14 +10,13 @@ export const Footer: React.FC = () => {
           
           {/* Col 1: Studio Identity & Ethos */}
           <div className="lg:col-span-4 flex flex-col gap-3">
-            <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs tracking-tight">
-                DX
-              </div>
-              <span className="font-display-lg text-lg text-on-surface font-bold">
-                {siteConfig.companyName}
-              </span>
-            </div>
+            <a href="#" className="inline-flex self-start group" aria-label={siteConfig.companyName}>
+              <img
+                src="/dexoy-logo.png"
+                alt={`${siteConfig.companyName} official logo`}
+                className="h-24 w-auto object-contain object-left transition-transform duration-200 group-hover:scale-[1.02]"
+              />
+            </a>
             
             <p className="font-body-sm text-xs text-on-surface-variant max-w-sm leading-relaxed">
               Founder-led engineering consultancy delivering high-leverage digital systems, bespoke software architecture, and practical operational intelligence.
