@@ -1,6 +1,6 @@
 # PrajaTech Solutions — Technology Solutions & Digital Services Company
 
-A production-ready, high-converting commercial website built for **PrajaTech Solutions**, a technology solutions and digital services company founded by **Daksh Prajapat (CEO)** and **Raghav Sharma (Co-Founder)**.
+A production-ready, high-converting commercial website built for **Dexoy Solutions**, a founder-led technology solutions and digital services studio founded by **Daksh Prajapat (Founder & CEO)**.
 
 ---
 
@@ -8,9 +8,8 @@ A production-ready, high-converting commercial website built for **PrajaTech Sol
 
 - **Company Positioning**: "Technology Solutions & Digital Services Company"
 - **Mission**: Helping businesses, startups, local businesses, professionals, and growing operations build, launch, manage, improve, and automate their digital systems.
-- **Founders**:
-  - **Daksh Prajapat** — CEO
-  - **Raghav Sharma** — Co-Founder
+- **Founder**:
+  - **Daksh Prajapat** — Founder & CEO
 - **Strict Integrity Rules Enforced**:
   - No fabricated testimonials, awards, certifications, or fake corporate stats.
   - Case studies framework established with a transparent notice: *"Case studies coming as we complete client projects."*
@@ -51,7 +50,7 @@ A production-ready, high-converting commercial website built for **PrajaTech Sol
   - **Lead Generation Form**: Complete project inquiry form with validation and reference ID confirmation.
 - **Dedicated Subpages**:
   - `/services`: Deep dive into all 10 core services with filter controls.
-  - `/about`: Company background, founder profiles (Daksh Prajapat & Raghav Sharma), and core operating principles.
+  - `/about`: Company background, founder profile (Daksh Prajapat), and core operating principles.
   - `/pricing`: Transparent pricing guide, payment milestone breakdown, and code ownership policies.
   - `/contact`: Dedicated contact hub, direct WhatsApp, Phone, Email, and Location placeholders.
   - `/case-studies`: Case studies framework and verification policy.
