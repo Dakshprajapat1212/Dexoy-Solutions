@@ -37,10 +37,10 @@ export const FAQSection: React.FC = () => {
         
         {/* Header */}
         <div className="text-center mb-12">
-          <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-blue-800 font-bold mb-3 bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
+          <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-emerald-800 font-bold mb-3 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
             Engineering Transparency
           </span>
-          <h2 className="font-headline-xl text-3xl sm:text-4xl text-[#0b183b] font-bold tracking-tight">
+          <h2 className="font-headline-xl text-3xl sm:text-4xl text-slate-900 font-bold tracking-tight">
             Frequently Asked Questions
           </h2>
           <p className="font-body-md text-sm sm:text-base text-slate-600 mt-2 max-w-xl mx-auto leading-relaxed">
@@ -65,7 +65,7 @@ export const FAQSection: React.FC = () => {
                   <span className="font-headline-sm text-sm sm:text-base font-bold text-slate-900">
                     {item.q}
                   </span>
-                  <span className={`material-symbols-outlined text-blue-700 shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`}>
+                  <span className={`material-symbols-outlined text-emerald-700 shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`}>
                     expand_more
                   </span>
                 </button>

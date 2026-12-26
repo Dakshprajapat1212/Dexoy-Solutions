@@ -28,8 +28,8 @@ export const ArchitectureVisualizer: React.FC = () => {
       name: 'Application & Core Logic',
       headline: 'Modern Component Architecture & Type Safety',
       tag: 'ZERO PLUGIN BLOAT',
-      color: 'border-t-4 border-t-indigo-600',
-      badgeColor: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+      color: 'border-t-4 border-t-emerald-600',
+      badgeColor: 'bg-emerald-50 text-emerald-700 border-emerald-200',
       icon: 'layers',
       details: [
         { label: 'Frontend Stack', value: 'Clean React + TypeScript with strict compiler validation' },
@@ -45,8 +45,8 @@ export const ArchitectureVisualizer: React.FC = () => {
       name: 'Async Automations & APIs',
       headline: 'Real-Time Webhooks & Messaging Pipelines',
       tag: 'INSTANT DISPATCH',
-      color: 'border-t-4 border-t-cyan-500',
-      badgeColor: 'bg-cyan-50 text-cyan-700 border-cyan-200',
+      color: 'border-t-4 border-t-amber-500',
+      badgeColor: 'bg-amber-50 text-amber-700 border-amber-200',
       icon: 'sync_alt',
       details: [
         { label: 'WhatsApp Dispatch', value: 'Instant order alerts and lead delivery directly to founder phone' },
@@ -82,10 +82,10 @@ export const ArchitectureVisualizer: React.FC = () => {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
           <div>
-            <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-blue-800 font-bold mb-3 bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
+            <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-emerald-800 font-bold mb-3 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
               Engineering Rigor
             </span>
-            <h2 className="font-headline-xl text-3xl sm:text-4xl text-[#0b183b] font-bold mt-1 leading-tight">
+            <h2 className="font-headline-xl text-3xl sm:text-4xl text-slate-900 font-bold mt-1 leading-tight">
               First-Principles System Architecture
             </h2>
           </div>
@@ -102,7 +102,7 @@ export const ArchitectureVisualizer: React.FC = () => {
               onClick={() => setActiveTier(idx)}
               className={`p-4 rounded-xl border text-left transition-all cursor-pointer ${
                 activeTier === idx
-                  ? 'bg-white shadow-sm border-slate-300 ring-2 ring-blue-600/30'
+                  ? 'bg-white shadow-sm border-slate-300 ring-2 ring-emerald-600/30'
                   : 'bg-white/60 hover:bg-white border-slate-200 text-slate-600 hover:text-slate-900'
               }`}
             >

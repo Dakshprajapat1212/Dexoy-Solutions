@@ -111,10 +111,10 @@ ${formData.problemDescription.trim()}
           transition={{ duration: 0.5, ease: 'easeOut' as const }}
         >
           <div>
-            <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-blue-800 font-bold mb-3 bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
+            <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-emerald-800 font-bold mb-3 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
               Immediate Intake
             </span>
-            <h2 className="font-headline-xl text-3xl sm:text-4xl text-[#0b183b] font-bold mt-1 leading-tight">
+            <h2 className="font-headline-xl text-3xl sm:text-4xl text-slate-900 font-bold mt-1 leading-tight">
               Start a conversation
             </h2>
             <p className="font-body-md text-sm sm:text-base text-slate-600 mt-3 leading-relaxed">
@@ -123,7 +123,7 @@ ${formData.problemDescription.trim()}
 
             <div className="mt-8 space-y-4">
               <div className="flex items-start gap-3">
-                <span className="material-symbols-outlined text-cyan-600 text-xl mt-0.5 shrink-0">verified</span>
+                <span className="material-symbols-outlined text-emerald-600 text-xl mt-0.5 shrink-0">verified</span>
                 <div>
                   <h4 className="font-body-sm text-sm font-bold text-slate-900">Direct reply within 6 hours</h4>
                   <p className="font-label-sm text-xs text-slate-600">No automated nurture sequences or aggressive sales calls.</p>
@@ -148,9 +148,9 @@ ${formData.problemDescription.trim()}
             </div>
           </div>
 
-          <div className="p-5 bg-blue-50/60 rounded-2xl border border-blue-200/80 flex items-center justify-between">
+          <div className="p-5 bg-emerald-50/60 rounded-2xl border border-emerald-200/80 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <span className="material-symbols-outlined text-blue-700 text-2xl">chat</span>
+              <span className="material-symbols-outlined text-emerald-700 text-2xl">chat</span>
               <div>
                 <p className="text-xs font-bold text-slate-900">Prefer a quick chat right now?</p>
                 <p className="text-[11px] text-slate-600 font-mono">Message Daksh directly on WhatsApp</p>
@@ -160,7 +160,7 @@ ${formData.problemDescription.trim()}
               href={getWhatsAppLink("Hello Daksh, I want to discuss a project directly.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs py-2.5 px-4 rounded-xl transition-all shadow-xs shrink-0"
+              className="bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs py-2.5 px-4 rounded-xl transition-all shadow-xs shrink-0"
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
             >
@@ -171,7 +171,7 @@ ${formData.problemDescription.trim()}
 
         {/* Right Column: Intake Form Card */}
         <motion.div 
-          className="lg:col-span-7 bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-sm border-t-4 border-t-blue-700"
+          className="lg:col-span-7 bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-sm border-t-4 border-t-emerald-700"
           initial={{ opacity: 0, x: 20 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
@@ -179,7 +179,7 @@ ${formData.problemDescription.trim()}
         >
           {submittedRef && submittedWhatsAppUrl ? (
             <div className="py-8 flex flex-col items-center justify-center text-center">
-              <div className="w-16 h-16 rounded-full bg-blue-50 text-blue-700 flex items-center justify-center mb-4 border border-blue-200 shadow-xs">
+              <div className="w-16 h-16 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4 border border-emerald-200 shadow-xs">
                 <span className="material-symbols-outlined text-3xl">chat</span>
               </div>
               <h3 className="font-headline-md text-2xl font-bold text-slate-900">
@@ -190,14 +190,14 @@ ${formData.problemDescription.trim()}
               </p>
               
               <div className="mt-4 p-3 bg-slate-50 rounded-xl border border-slate-200 font-mono text-xs text-slate-600">
-                Reference ID: <span className="font-bold text-slate-900">{submittedRef}</span> &bull; Number: <span className="text-blue-700 font-bold">+91 8502099643</span>
+                Reference ID: <span className="font-bold text-slate-900">{submittedRef}</span> &bull; Number: <span className="text-emerald-700 font-bold">+91 8502099643</span>
               </div>
 
               <motion.a 
                 href={submittedWhatsAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#0b183b] via-indigo-900 to-blue-700 hover:from-indigo-900 hover:to-blue-600 text-white font-bold text-sm py-3.5 px-6 rounded-xl transition-all shadow-md shadow-blue-900/20"
+                className="mt-6 inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm py-3.5 px-6 rounded-xl transition-all shadow-md shadow-emerald-700/25"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
               >
@@ -251,7 +251,7 @@ ${formData.problemDescription.trim()}
                     value={formData.name}
                     onChange={handleInputChange}
                     placeholder="e.g. Ramesh Sharma"
-                    className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-colors"
+                    className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 transition-colors"
                   />
                 </div>
 
@@ -265,7 +265,7 @@ ${formData.problemDescription.trim()}
                     value={formData.businessName}
                     onChange={handleInputChange}
                     placeholder="e.g. Apex Logistics"
-                    className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-colors"
+                    className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 transition-colors"
                   />
                 </div>
               </div>
@@ -281,7 +281,7 @@ ${formData.problemDescription.trim()}
                     value={formData.email}
                     onChange={handleInputChange}
                     placeholder="name@business.com"
-                    className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-colors"
+                    className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 transition-colors"
                   />
                 </div>
 
@@ -295,7 +295,7 @@ ${formData.problemDescription.trim()}
                     value={formData.phone}
                     onChange={handleInputChange}
                     placeholder="+91 98765 43210"
-                    className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-colors"
+                    className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 transition-colors"
                   />
                 </div>
               </div>
@@ -310,7 +310,7 @@ ${formData.problemDescription.trim()}
                     onClick={() => handleCheckboxChange('newWebsite')}
                     className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer transition-colors ${
                       formData.goals.newWebsite 
-                        ? 'border-blue-600 bg-blue-50 text-slate-950 font-bold' 
+                        ? 'border-emerald-600 bg-emerald-50 text-emerald-950 font-bold' 
                         : 'border-slate-200 bg-slate-50/60 hover:border-slate-300 text-slate-700'
                     }`}
                   >
@@ -318,7 +318,7 @@ ${formData.problemDescription.trim()}
                       type="checkbox" 
                       checked={formData.goals.newWebsite} 
                       readOnly 
-                      className="accent-blue-700 w-4 h-4 rounded"
+                      className="accent-emerald-700 w-4 h-4 rounded"
                     />
                     <span className="text-xs sm:text-sm">Build a new high-speed website</span>
                   </label>
@@ -327,7 +327,7 @@ ${formData.problemDescription.trim()}
                     onClick={() => handleCheckboxChange('maintainWebsite')}
                     className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer transition-colors ${
                       formData.goals.maintainWebsite 
-                        ? 'border-blue-600 bg-blue-50 text-slate-950 font-bold' 
+                        ? 'border-emerald-600 bg-emerald-50 text-emerald-950 font-bold' 
                         : 'border-slate-200 bg-slate-50/60 hover:border-slate-300 text-slate-700'
                     }`}
                   >
@@ -335,7 +335,7 @@ ${formData.problemDescription.trim()}
                       type="checkbox" 
                       checked={formData.goals.maintainWebsite} 
                       readOnly 
-                      className="accent-blue-700 w-4 h-4 rounded"
+                      className="accent-emerald-700 w-4 h-4 rounded"
                     />
                     <span className="text-xs sm:text-sm">Maintain / repair an existing website</span>
                   </label>
@@ -344,7 +344,7 @@ ${formData.problemDescription.trim()}
                     onClick={() => handleCheckboxChange('automateWorkflows')}
                     className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer transition-colors ${
                       formData.goals.automateWorkflows 
-                        ? 'border-blue-600 bg-blue-50 text-slate-950 font-bold' 
+                        ? 'border-emerald-600 bg-emerald-50 text-emerald-950 font-bold' 
                         : 'border-slate-200 bg-slate-50/60 hover:border-slate-300 text-slate-700'
                     }`}
                   >
@@ -352,7 +352,7 @@ ${formData.problemDescription.trim()}
                       type="checkbox" 
                       checked={formData.goals.automateWorkflows} 
                       readOnly 
-                      className="accent-blue-700 w-4 h-4 rounded"
+                      className="accent-emerald-700 w-4 h-4 rounded"
                     />
                     <span className="text-xs sm:text-sm">Automate repetitive business workflows</span>
                   </label>
@@ -361,7 +361,7 @@ ${formData.problemDescription.trim()}
                     onClick={() => handleCheckboxChange('customSoftware')}
                     className={`flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer transition-colors ${
                       formData.goals.customSoftware 
-                        ? 'border-blue-600 bg-blue-50 text-slate-950 font-bold' 
+                        ? 'border-emerald-600 bg-emerald-50 text-emerald-950 font-bold' 
                         : 'border-slate-200 bg-slate-50/60 hover:border-slate-300 text-slate-700'
                     }`}
                   >
@@ -369,7 +369,7 @@ ${formData.problemDescription.trim()}
                       type="checkbox" 
                       checked={formData.goals.customSoftware} 
                       readOnly 
-                      className="accent-blue-700 w-4 h-4 rounded"
+                      className="accent-emerald-700 w-4 h-4 rounded"
                     />
                     <span className="text-xs sm:text-sm">Build custom software / internal tools</span>
                   </label>
@@ -387,7 +387,7 @@ ${formData.problemDescription.trim()}
                   value={formData.problemDescription}
                   onChange={handleInputChange}
                   placeholder="Tell us about your business, what is currently manual or broken, or what you want built. You don't need technical jargon."
-                  className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 resize-none transition-colors"
+                  className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-900 placeholder:text-slate-400 text-body-sm focus:outline-none focus:border-emerald-600 focus:ring-1 focus:ring-emerald-600 resize-none transition-colors"
                 />
               </div>
 
@@ -396,7 +396,7 @@ ${formData.problemDescription.trim()}
                 <motion.button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-gradient-to-r from-[#0b183b] via-indigo-900 to-blue-700 hover:from-indigo-900 hover:to-blue-600 text-white font-semibold text-sm py-3.5 rounded-xl transition-all shadow-md shadow-blue-900/20 flex items-center justify-center gap-2 disabled:opacity-60 cursor-pointer border border-blue-800/40"
+                  className="w-full bg-emerald-800 hover:bg-emerald-900 text-white font-semibold text-sm py-3.5 rounded-xl transition-all shadow-md shadow-emerald-800/25 flex items-center justify-center gap-2 disabled:opacity-60 cursor-pointer border border-emerald-700"
                   whileHover={{ scale: 1.01 }}
                   whileTap={{ scale: 0.99 }}
                 >

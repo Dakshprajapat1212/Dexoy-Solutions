@@ -50,7 +50,7 @@ export const Navbar: React.FC = () => {
             <span className="font-display-lg text-[17px] text-slate-900 font-bold tracking-tight leading-none">
               {siteConfig.companyName}
             </span>
-            <span className="font-mono text-[10px] text-blue-700 font-semibold uppercase tracking-widest leading-tight mt-0.5">
+            <span className="font-mono text-[10px] text-emerald-800 font-semibold uppercase tracking-widest leading-tight mt-0.5">
               Technology Solutions
             </span>
           </div>
@@ -84,7 +84,7 @@ export const Navbar: React.FC = () => {
           </motion.a>
 
           <motion.a
-            className="inline-flex items-center justify-center bg-gradient-to-r from-[#0b183b] via-indigo-900 to-blue-800 hover:from-indigo-900 hover:to-blue-700 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-all shadow-md shadow-blue-900/20 border border-blue-800/40"
+            className="inline-flex items-center justify-center bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-all shadow-md shadow-emerald-800/20 border border-emerald-700"
             href="#intake"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
@@ -133,7 +133,7 @@ export const Navbar: React.FC = () => {
                   href={getWhatsAppLink()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full text-center bg-blue-700 hover:bg-blue-800 text-white font-semibold text-xs py-2.5 rounded-lg transition-colors"
+                  className="w-full text-center bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-xs py-2.5 rounded-lg transition-colors"
                 >
                   Chat on WhatsApp (+91 8502099643)
                 </a>

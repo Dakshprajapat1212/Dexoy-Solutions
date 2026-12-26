@@ -55,8 +55,8 @@ export const PrototypesSection: React.FC = () => {
 
       {/* Header */}
       <div className="max-w-2xl mb-12">
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-blue-50 border border-blue-200 text-blue-900 rounded-full font-mono text-[11px] font-bold mb-3 uppercase tracking-widest">
-          <span className="w-2 h-2 rounded-full bg-cyan-500 animate-pulse" />
+        <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-primary-fixed/40 border border-primary-fixed text-on-primary-fixed rounded-full font-mono text-[11px] font-bold mb-3 uppercase tracking-widest">
+          <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse" />
           FUNCTIONAL WORK &bull; WORKING PROTOTYPES
         </div>
         <h2 className="font-headline-xl text-3xl sm:text-4xl text-on-surface font-bold leading-tight">
@@ -120,7 +120,7 @@ export const PrototypesSection: React.FC = () => {
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-on-surface">
                 {demos[activeDemo].features.map((feat) => (
                   <li key={feat} className="flex items-start gap-2">
-                    <span className="material-symbols-outlined text-sm text-blue-600 mt-0.5 shrink-0">check_circle</span>
+                    <span className="material-symbols-outlined text-sm text-emerald-700 mt-0.5 shrink-0">check_circle</span>
                     <span>{feat}</span>
                   </li>
                 ))}
