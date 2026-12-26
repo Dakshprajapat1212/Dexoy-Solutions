@@ -61,10 +61,10 @@ export const ProblemMatrix: React.FC = () => {
       serviceTag: "Practical AI Integration",
       timeframe: "1–2 Weeks Setup",
       whatsappMsg: "Hello Daksh, we want an automated WhatsApp/website assistant to answer repetitive customer FAQs.",
-      color: "bg-emerald-50 text-emerald-700 border-emerald-200/80",
-      pillColor: "bg-emerald-50 text-emerald-800 border-emerald-200",
-      accentBorder: "border-t-4 border-t-emerald-600",
-      actionColor: "text-emerald-700",
+      color: "bg-cyan-50 text-cyan-700 border-cyan-200/80",
+      pillColor: "bg-cyan-50 text-cyan-800 border-cyan-200",
+      accentBorder: "border-t-4 border-t-cyan-500",
+      actionColor: "text-cyan-700",
     },
     {
       icon: 'cloud_off',
@@ -86,10 +86,10 @@ export const ProblemMatrix: React.FC = () => {
 
         {/* Section Header */}
         <div className="max-w-2xl mb-12">
-          <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-emerald-800 font-bold mb-3 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+          <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-blue-800 font-bold mb-3 bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
             Self-Diagnostic Matrix
           </span>
-          <h2 className="font-headline-xl text-3xl sm:text-4xl text-slate-900 font-bold mt-1 leading-tight">
+          <h2 className="font-headline-xl text-3xl sm:text-4xl text-[#0b183b] font-bold mt-1 leading-tight">
             What are you trying to solve?
           </h2>
           <p className="font-body-md text-sm sm:text-base text-slate-600 mt-2 leading-relaxed">
@@ -109,7 +109,7 @@ export const ProblemMatrix: React.FC = () => {
                 transition={{ type: 'spring', stiffness: 300, damping: 25 }}
                 className={`p-6 rounded-2xl bg-white border transition-all flex flex-col justify-between shadow-xs cursor-pointer ${prob.accentBorder} ${
                   isSelected
-                    ? 'ring-2 ring-emerald-600/40 border-slate-300'
+                    ? 'ring-2 ring-blue-600/40 border-slate-300'
                     : 'border-slate-200/90 hover:border-slate-300'
                 }`}
               >
@@ -153,7 +153,7 @@ export const ProblemMatrix: React.FC = () => {
         {/* Bottom Direct Route Banner */}
         <div className="mt-8 p-4 sm:p-5 rounded-2xl bg-white border border-slate-200/90 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-xs">
           <div className="flex items-center gap-2.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shrink-0" />
+            <span className="w-2.5 h-2.5 rounded-full bg-cyan-500 animate-pulse shrink-0" />
             <p className="text-xs sm:text-sm font-medium text-slate-800">
               Not sure which category fits your need? Just describe what's slowing your business down.
             </p>
@@ -162,7 +162,7 @@ export const ProblemMatrix: React.FC = () => {
             href={getWhatsAppLink("Hello Daksh, I have a technical bottleneck in my business and want to ask your advice.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-emerald-700 hover:text-emerald-800 hover:underline shrink-0"
+            className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-blue-700 hover:text-blue-800 hover:underline shrink-0"
           >
             <span>Ask Daksh on WhatsApp &rarr;</span>
           </a>

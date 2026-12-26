@@ -41,8 +41,8 @@ export const Hero: React.FC = () => {
       detail: 'Proactive server updates, automated backups, 4h direct WhatsApp response',
       timeframe: 'Monthly Retainer',
       icon: 'shield',
-      color: 'bg-emerald-50 text-emerald-700 border-emerald-200/80',
-      tagColor: 'bg-emerald-50 text-emerald-800 border-emerald-200/60',
+      color: 'bg-cyan-50 text-cyan-700 border-cyan-200/80',
+      tagColor: 'bg-cyan-50 text-cyan-800 border-cyan-200/60',
     }
   ];
 
@@ -66,7 +66,7 @@ export const Hero: React.FC = () => {
       title: 'Zero-Downtime Deployment',
       desc: 'Clean DNS cutover, automated SSL certificate renewal, and full smoke testing before handling real customer traffic.',
       icon: 'rocket_launch',
-      color: 'text-emerald-700 bg-emerald-50',
+      color: 'text-cyan-700 bg-cyan-50',
     },
   ];
 
@@ -90,17 +90,17 @@ export const Hero: React.FC = () => {
       desc: 'You own your code repository, domains, and server credentials outright. Zero vendor lock-in.',
       icon: 'lock_open',
       badge: 'FULL OWNERSHIP',
-      badgeColor: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+      badgeColor: 'bg-cyan-50 text-cyan-800 border-cyan-200',
     },
   ];
 
   return (
     <section className="relative w-full max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 pt-32 pb-20 sm:pb-28 overflow-hidden">
       
-      {/* Background Soft Atmospheric Mesh - Google Caliber */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-6xl h-[500px] pointer-events-none -z-10 opacity-70">
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-emerald-100/60 rounded-full blur-3xl" />
-        <div className="absolute top-12 right-1/4 w-96 h-96 bg-blue-100/50 rounded-full blur-3xl" />
+      {/* Background Soft Atmospheric Mesh - Dexoy Brand Palette */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-6xl h-[500px] pointer-events-none -z-10 opacity-75">
+        <div className="absolute top-0 left-1/4 w-96 h-96 bg-indigo-100/60 rounded-full blur-3xl" />
+        <div className="absolute top-12 right-1/4 w-96 h-96 bg-cyan-100/55 rounded-full blur-3xl" />
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
@@ -111,21 +111,21 @@ export const Hero: React.FC = () => {
           {/* Status Badge */}
           <motion.div 
             {...fadeUp(0.06)} 
-            className="inline-flex items-center gap-2 self-start bg-emerald-50 border border-emerald-200/90 text-emerald-900 px-3.5 py-1.5 rounded-full shadow-xs"
+            className="inline-flex items-center gap-2 self-start bg-blue-50 border border-blue-200/90 text-blue-900 px-3.5 py-1.5 rounded-full shadow-xs"
           >
-            <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shadow-sm shadow-emerald-500/50" />
+            <span className="w-2.5 h-2.5 rounded-full bg-cyan-500 animate-pulse shadow-sm shadow-cyan-500/50" />
             <span className="font-mono text-[11px] uppercase tracking-wider font-bold">
               Founder-Led Studio &bull; Direct Accountability
             </span>
           </motion.div>
 
-          {/* Master Headline with Vivid Gradient Accent */}
+          {/* Master Headline with Vivid Dexoy Gradient Accent */}
           <motion.h1
             {...fadeUp(0.12)}
-            className="font-display-lg text-[38px] sm:text-[48px] lg:text-[56px] font-bold text-slate-900 tracking-tight leading-[1.12]"
+            className="font-display-lg text-[38px] sm:text-[48px] lg:text-[56px] font-bold text-[#0b183b] tracking-tight leading-[1.12]"
           >
             Websites, custom software, and smart automation —{' '}
-            <span className="bg-gradient-to-r from-emerald-800 via-teal-700 to-emerald-900 bg-clip-text text-transparent font-extrabold underline decoration-emerald-300 decoration-4 underline-offset-4">
+            <span className="bg-gradient-to-r from-indigo-800 via-blue-600 to-cyan-500 bg-clip-text text-transparent font-extrabold underline decoration-cyan-300 decoration-4 underline-offset-4">
               built &amp; managed
             </span>{' '}
             for your business.
@@ -134,7 +134,7 @@ export const Hero: React.FC = () => {
           {/* Direct Plain-English Subtext */}
           <motion.p {...fadeUp(0.18)} className="font-body-lg text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
             Whether you need a high-converting digital storefront, custom internal tooling, or dependable daily maintenance for your existing tech stack, founder{' '}
-            <strong className="text-slate-900 font-semibold">{siteConfig.founder.name}</strong>{' '}
+            <strong className="text-[#0b183b] font-semibold">{siteConfig.founder.name}</strong>{' '}
             delivers honest engineering without agency overhead or jargon.
           </motion.p>
 
@@ -142,7 +142,7 @@ export const Hero: React.FC = () => {
           <motion.div {...fadeUp(0.24)} className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
             <motion.a
               href="#intake"
-              className="inline-flex items-center justify-center bg-emerald-800 hover:bg-emerald-900 text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition-all shadow-md shadow-emerald-800/25 border border-emerald-700 cursor-pointer"
+              className="inline-flex items-center justify-center bg-gradient-to-r from-[#0b183b] via-indigo-900 to-blue-700 hover:from-indigo-900 hover:to-blue-600 text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition-all shadow-md shadow-blue-900/20 border border-blue-800/40 cursor-pointer"
               whileHover={{ scale: 1.02, y: -1 }}
               whileTap={{ scale: 0.98 }}
             >
@@ -151,7 +151,7 @@ export const Hero: React.FC = () => {
             </motion.a>
             <motion.a
               href="#services"
-              className="inline-flex items-center justify-center bg-white hover:bg-slate-50 border border-slate-300 hover:border-slate-400 text-slate-800 font-semibold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-xs"
+              className="inline-flex items-center justify-center bg-white hover:bg-slate-50 border border-slate-300 hover:border-blue-300 text-slate-800 font-semibold text-sm px-6 py-3.5 rounded-xl transition-all cursor-pointer shadow-xs"
               whileHover={{ scale: 1.01, y: -1 }}
               whileTap={{ scale: 0.98 }}
             >
@@ -161,9 +161,9 @@ export const Hero: React.FC = () => {
 
           {/* Direct WhatsApp Route */}
           <motion.div {...fadeUp(0.3)} className="flex items-center gap-2 text-slate-600 text-xs sm:text-sm">
-            <span className="material-symbols-outlined text-emerald-600 text-lg">chat</span>
+            <span className="material-symbols-outlined text-blue-600 text-lg">chat</span>
             <a
-              className="text-emerald-700 hover:text-emerald-800 hover:underline font-bold"
+              className="text-blue-700 hover:text-blue-800 hover:underline font-bold"
               href={getWhatsAppLink()}
               target="_blank"
               rel="noopener noreferrer"
@@ -180,9 +180,9 @@ export const Hero: React.FC = () => {
             className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-slate-200"
           >
             {[
-              { icon: 'verified_user', label: 'Direct Founder Access', color: 'text-emerald-600' },
+              { icon: 'verified_user', label: 'Direct Founder Access', color: 'text-cyan-600' },
               { icon: 'payments', label: 'Fixed Milestone Pricing', color: 'text-blue-600' },
-              { icon: 'lock_open', label: '100% Code Ownership', color: 'text-indigo-600' },
+              { icon: 'lock_open', label: '100% Code Ownership', color: 'text-indigo-700' },
             ].map((t) => (
               <div key={t.label} className="flex items-center gap-2 text-xs">
                 <span className={`material-symbols-outlined ${t.color} text-base`}>{t.icon}</span>
@@ -199,15 +199,15 @@ export const Hero: React.FC = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.15, ease: "easeOut" as const }}
-            className="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-[0_10px_35px_rgba(15,23,42,0.06)] border-t-4 border-t-emerald-700 relative"
+            className="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-[0_10px_35px_rgba(15,23,42,0.06)] border-t-4 border-t-blue-700 relative"
           >
             {/* Top Interactive Tabs Header */}
             <div className="flex items-center justify-between pb-3.5 border-b border-slate-100">
               <span className="font-mono text-[11px] uppercase tracking-wider text-slate-500 font-bold flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
+                <span className="w-2 h-2 rounded-full bg-cyan-500 animate-ping" />
                 SYSTEM BLUEPRINT
               </span>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 font-mono text-[10px] font-bold border border-emerald-200/80">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-cyan-50 text-cyan-800 font-mono text-[10px] font-bold border border-cyan-200/80">
                 ACTIVE
               </span>
             </div>
@@ -309,7 +309,7 @@ export const Hero: React.FC = () => {
                     >
                       <div className="flex items-center justify-between mb-1">
                         <h4 className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
-                          <span className="material-symbols-outlined text-emerald-700 text-base">{g.icon}</span>
+                          <span className="material-symbols-outlined text-blue-700 text-base">{g.icon}</span>
                           <span>{g.title}</span>
                         </h4>
                         <span className={`font-mono text-[9px] uppercase tracking-wider font-bold px-2 py-0.5 rounded border ${g.badgeColor}`}>
@@ -326,14 +326,14 @@ export const Hero: React.FC = () => {
             {/* Bottom Reassurance */}
             <div className="mt-4 pt-3.5 border-t border-slate-100 flex items-center justify-between">
               <div className="flex items-center gap-2">
-                <span className="material-symbols-outlined text-emerald-700 text-sm">support_agent</span>
+                <span className="material-symbols-outlined text-blue-700 text-sm">support_agent</span>
                 <span className="text-xs font-medium text-slate-800">Need advice on tech choice?</span>
               </div>
               <a
                 href={getWhatsAppLink("Hello Daksh, I have a quick question regarding my business tech setup.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs font-mono font-bold text-emerald-700 hover:text-emerald-800 hover:underline"
+                className="text-xs font-mono font-bold text-blue-700 hover:text-blue-800 hover:underline"
               >
                 Ask Daksh &rarr;
               </a>

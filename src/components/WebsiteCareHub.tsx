@@ -8,7 +8,7 @@ export const WebsiteCareHub: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
         
         <motion.div 
-          className="bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-10 lg:p-12 shadow-sm border-t-4 border-t-amber-500"
+          className="bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-10 lg:p-12 shadow-sm border-t-4 border-t-blue-700"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
@@ -19,14 +19,14 @@ export const WebsiteCareHub: React.FC = () => {
             {/* Left Column: Care Pitch */}
             <div className="lg:col-span-7 flex flex-col gap-5">
               
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-amber-50 border border-amber-200 rounded-full w-fit">
-                <span className="material-symbols-outlined text-amber-700 text-base">support</span>
-                <span className="font-mono text-[11px] font-bold text-amber-900 uppercase tracking-wider">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-blue-50 border border-blue-200 rounded-full w-fit">
+                <span className="material-symbols-outlined text-blue-700 text-base">support</span>
+                <span className="font-mono text-[11px] font-bold text-blue-900 uppercase tracking-wider">
                   Website Maintenance &amp; Repair Retainer
                 </span>
               </div>
 
-              <h2 className="font-headline-lg text-2xl sm:text-3xl text-slate-900 tracking-tight font-bold">
+              <h2 className="font-headline-lg text-2xl sm:text-3xl text-[#0b183b] tracking-tight font-bold">
                 Already have a website? We&rsquo;ll maintain, secure, and improve it every month.
               </h2>
 
@@ -47,7 +47,7 @@ export const WebsiteCareHub: React.FC = () => {
                     icon: 'verified_user',
                     title: 'Security & Updates',
                     desc: 'Regular updates tested safely on staging to avoid broken layouts.',
-                    color: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+                    color: 'bg-cyan-50 text-cyan-700 border-cyan-200',
                   },
                   {
                     icon: 'speed',
@@ -81,7 +81,7 @@ export const WebsiteCareHub: React.FC = () => {
 
               {/* Founder Direct Guarantee */}
               <div className="pt-3 border-t border-slate-100 flex items-center gap-3 text-xs text-slate-600">
-                <span className="material-symbols-outlined text-emerald-600 text-base">verified</span>
+                <span className="material-symbols-outlined text-cyan-600 text-base">verified</span>
                 <span>Direct WhatsApp contact with engineer Daksh &bull; 4h response window</span>
               </div>
 
@@ -90,11 +90,11 @@ export const WebsiteCareHub: React.FC = () => {
             {/* Right Column: Pricing Retainer Card */}
             <div className="lg:col-span-5">
               <div 
-                className="p-6 sm:p-8 bg-slate-50/90 border border-slate-200 rounded-2xl flex flex-col justify-between shadow-xs border-t-4 border-t-emerald-700"
+                className="p-6 sm:p-8 bg-slate-50/90 border border-slate-200 rounded-2xl flex flex-col justify-between shadow-xs border-t-4 border-t-cyan-600"
               >
                 <div>
                   <div className="flex items-center justify-between pb-3 border-b border-slate-200">
-                    <span className="font-mono text-xs text-emerald-800 uppercase tracking-widest font-bold">
+                    <span className="font-mono text-xs text-blue-800 uppercase tracking-widest font-bold">
                       Monthly Care Retainer
                     </span>
                     <span className="text-[11px] font-mono text-slate-700 bg-white px-2.5 py-0.5 rounded-full border border-slate-200 font-bold">
@@ -103,7 +103,7 @@ export const WebsiteCareHub: React.FC = () => {
                   </div>
 
                   <div className="mt-4">
-                    <h3 className="font-headline-md text-xl font-bold text-slate-900">Standard Website Care</h3>
+                    <h3 className="font-headline-md text-xl font-bold text-[#0b183b]">Standard Website Care</h3>
                     <p className="text-xs text-slate-600 mt-1">
                       Ideal for business websites, landing pages, and service providers.
                     </p>
@@ -118,7 +118,7 @@ export const WebsiteCareHub: React.FC = () => {
                       'Direct WhatsApp access to Daksh',
                     ].map((feature) => (
                       <li key={feature} className="flex items-center gap-2">
-                        <span className="material-symbols-outlined text-sm text-emerald-600">check_circle</span>
+                        <span className="material-symbols-outlined text-sm text-blue-600">check_circle</span>
                         <span>{feature}</span>
                       </li>
                     ))}
@@ -130,7 +130,7 @@ export const WebsiteCareHub: React.FC = () => {
                     href={getWhatsAppLink("Hello Daksh, I'd like to ask about monthly maintenance for my current website.")}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full text-center bg-emerald-800 hover:bg-emerald-900 text-white font-semibold text-xs py-3.5 rounded-xl transition-all shadow-md shadow-emerald-800/20 cursor-pointer"
+                    className="w-full text-center bg-gradient-to-r from-[#0b183b] via-indigo-900 to-blue-700 hover:from-indigo-900 hover:to-blue-600 text-white font-semibold text-xs py-3.5 rounded-xl transition-all shadow-md shadow-blue-900/20 cursor-pointer"
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                   >

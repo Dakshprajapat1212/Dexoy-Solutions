@@ -16,9 +16,9 @@ export const CapabilitiesSection: React.FC = () => {
       timeline: '2 – 4 Weeks',
       isCore: true,
       tag: 'web',
-      accent: 'border-t-4 border-t-emerald-600',
-      tagColor: 'text-emerald-700 bg-emerald-50 border-emerald-200',
-      badgeColor: 'bg-emerald-700 text-white',
+      accent: 'border-t-4 border-t-indigo-700',
+      tagColor: 'text-indigo-700 bg-indigo-50 border-indigo-200',
+      badgeColor: 'bg-indigo-700 text-white',
     },
     {
       id: 'automation',
@@ -31,9 +31,9 @@ export const CapabilitiesSection: React.FC = () => {
       timeline: '3 – 7 Days',
       isCore: false,
       tag: 'automation',
-      accent: 'border-t-4 border-t-amber-500',
-      tagColor: 'text-amber-700 bg-amber-50 border-amber-200',
-      badgeColor: 'bg-amber-600 text-white',
+      accent: 'border-t-4 border-t-cyan-500',
+      tagColor: 'text-cyan-700 bg-cyan-50 border-cyan-200',
+      badgeColor: 'bg-cyan-600 text-white',
     },
     {
       id: 'ai',
@@ -46,9 +46,9 @@ export const CapabilitiesSection: React.FC = () => {
       timeline: '1 – 2 Weeks',
       isCore: false,
       tag: 'ai',
-      accent: 'border-t-4 border-t-indigo-600',
-      tagColor: 'text-indigo-700 bg-indigo-50 border-indigo-200',
-      badgeColor: 'bg-indigo-600 text-white',
+      accent: 'border-t-4 border-t-blue-600',
+      tagColor: 'text-blue-700 bg-blue-50 border-blue-200',
+      badgeColor: 'bg-blue-600 text-white',
     },
     {
       id: 'cloud',
@@ -76,9 +76,9 @@ export const CapabilitiesSection: React.FC = () => {
       timeline: 'Monthly Care',
       isCore: false,
       tag: 'care',
-      accent: 'border-t-4 border-t-teal-600',
-      tagColor: 'text-teal-700 bg-teal-50 border-teal-200',
-      badgeColor: 'bg-teal-700 text-white',
+      accent: 'border-t-4 border-t-amber-500',
+      tagColor: 'text-amber-800 bg-amber-50 border-amber-200',
+      badgeColor: 'bg-amber-600 text-white',
     }
   ];
 
@@ -99,10 +99,10 @@ export const CapabilitiesSection: React.FC = () => {
       {/* Section Header */}
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
         <div>
-          <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-emerald-800 font-bold mb-3 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+          <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-blue-800 font-bold mb-3 bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
             Technical Scope
           </span>
-          <h2 className="font-headline-xl text-3xl sm:text-4xl text-slate-900 font-bold mt-1 leading-tight">
+          <h2 className="font-headline-xl text-3xl sm:text-4xl text-[#0b183b] font-bold mt-1 leading-tight">
             Capabilities Architecture
           </h2>
         </div>
@@ -119,7 +119,7 @@ export const CapabilitiesSection: React.FC = () => {
             onClick={() => setFilter(tab.id as typeof filter)}
             className={`px-4 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all cursor-pointer ${
               filter === tab.id
-                ? 'bg-slate-900 text-white shadow-sm font-bold'
+                ? 'bg-[#0b183b] text-white shadow-sm font-bold'
                 : 'bg-slate-100/90 text-slate-600 hover:bg-slate-200 hover:text-slate-900 border border-slate-200/80'
             }`}
           >
@@ -166,7 +166,7 @@ export const CapabilitiesSection: React.FC = () => {
                 <ul className="space-y-2 border-t border-slate-100 pt-3">
                   {pillar.items.map((it) => (
                     <li key={it} className="flex items-start gap-2 text-slate-800 font-body-sm text-xs">
-                      <span className="material-symbols-outlined text-sm text-emerald-600 mt-0.5 shrink-0">check_circle</span>
+                      <span className="material-symbols-outlined text-sm text-blue-600 mt-0.5 shrink-0">check_circle</span>
                       <span>{it}</span>
                     </li>
                   ))}

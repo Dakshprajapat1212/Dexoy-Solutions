@@ -90,10 +90,10 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
       
       {/* Header */}
       <div className="max-w-2xl mb-12">
-        <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-emerald-800 font-bold mb-3 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+        <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-blue-800 font-bold mb-3 bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
           Transparent Scope Estimator
         </span>
-        <h2 className="font-headline-xl text-3xl sm:text-4xl text-slate-900 font-bold mt-1 leading-tight">
+        <h2 className="font-headline-xl text-3xl sm:text-4xl text-[#0b183b] font-bold mt-1 leading-tight">
           Calculate Your Project Scope
         </h2>
         <p className="font-body-md text-sm sm:text-base text-slate-600 mt-2 leading-relaxed">
@@ -101,7 +101,7 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
         </p>
       </div>
 
-      <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-10 items-start border-t-4 border-t-emerald-700">
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-10 items-start border-t-4 border-t-indigo-700">
         
         {/* Left Column: Interactive Selectors */}
         <div className="lg:col-span-7 flex flex-col gap-6">
@@ -118,13 +118,13 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
                   onClick={() => setProjectType(t.id as typeof projectType)}
                   className={`p-4 rounded-xl border text-left transition-all cursor-pointer ${
                     projectType === t.id
-                      ? 'bg-emerald-50/70 border-emerald-600 ring-2 ring-emerald-600/20'
+                      ? 'bg-blue-50/70 border-blue-600 ring-2 ring-blue-600/20'
                       : 'bg-slate-50/80 hover:bg-slate-100 border-slate-200'
                   }`}
                 >
                   <div className="flex items-center justify-between mb-1">
                     <span className="text-xs font-bold text-slate-900">{t.name}</span>
-                    <span className="text-[10px] font-mono font-bold text-emerald-800 bg-emerald-100/80 px-2 py-0.5 rounded">
+                    <span className="text-[10px] font-mono font-bold text-blue-800 bg-blue-100/80 px-2 py-0.5 rounded">
                       {t.badge}
                     </span>
                   </div>
@@ -146,7 +146,7 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
                   onClick={() => toggleAddon(opt.id)}
                   className={`p-3 rounded-xl border flex items-center justify-between cursor-pointer transition-colors ${
                     addons[opt.id]
-                      ? 'bg-emerald-50/50 border-emerald-500'
+                      ? 'bg-blue-50/50 border-blue-500'
                       : 'bg-slate-50/50 border-slate-200 hover:border-slate-300'
                   }`}
                 >
@@ -155,7 +155,7 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
                       type="checkbox"
                       checked={addons[opt.id] || false}
                       readOnly
-                      className="accent-emerald-700 w-4 h-4 rounded"
+                      className="accent-blue-700 w-4 h-4 rounded"
                     />
                     <span className="text-xs font-medium text-slate-800">{opt.label}</span>
                   </div>
@@ -174,14 +174,14 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
               <span className="font-mono text-xs font-bold text-slate-500 uppercase tracking-wider">
                 Engineering Estimate
               </span>
-              <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-mono text-[10px] font-bold">
+              <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-cyan-100 text-cyan-800 font-mono text-[10px] font-bold">
                 FIXED MILESTONES
               </span>
             </div>
 
             <div className="mt-4">
               <span className="text-xs text-slate-500 font-mono">Estimated Turnaround:</span>
-              <p className="font-headline-lg text-2xl font-bold text-slate-900 mt-0.5">
+              <p className="font-headline-lg text-2xl font-bold text-[#0b183b] mt-0.5">
                 {estimatedDays}
               </p>
             </div>
@@ -193,7 +193,7 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
               </p>
               
               <div className="flex items-start gap-2.5">
-                <span className="font-mono font-bold text-emerald-700">01</span>
+                <span className="font-mono font-bold text-blue-700">01</span>
                 <div>
                   <span className="font-bold text-slate-900">1-Page Scope Lock</span>
                   <p className="text-[11px] text-slate-500">Exact deliverables and milestone price agreed upfront.</p>
@@ -201,7 +201,7 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
               </div>
 
               <div className="flex items-start gap-2.5">
-                <span className="font-mono font-bold text-emerald-700">02</span>
+                <span className="font-mono font-bold text-blue-700">02</span>
                 <div>
                   <span className="font-bold text-slate-900">Staged Browser Testing</span>
                   <p className="text-[11px] text-slate-500">Live preview environment tested on mobile and desktop.</p>
@@ -209,7 +209,7 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
               </div>
 
               <div className="flex items-start gap-2.5">
-                <span className="font-mono font-bold text-emerald-700">03</span>
+                <span className="font-mono font-bold text-blue-700">03</span>
                 <div>
                   <span className="font-bold text-slate-900">Production Cutover</span>
                   <p className="text-[11px] text-slate-500">Zero-downtime DNS transfer, SSL active, 100% code handover.</p>
@@ -222,7 +222,7 @@ Hi Daksh, I used your Scope Calculator and would like to review this exact speci
             href={generateWhatsAppExport()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 w-full bg-emerald-800 hover:bg-emerald-900 text-white font-semibold text-xs py-3.5 rounded-xl transition-all shadow-md shadow-emerald-800/25"
+            className="inline-flex items-center justify-center gap-2 w-full bg-gradient-to-r from-[#0b183b] via-indigo-900 to-blue-700 hover:from-indigo-900 hover:to-blue-600 text-white font-semibold text-xs py-3.5 rounded-xl transition-all shadow-md shadow-blue-900/20"
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
           >

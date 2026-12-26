@@ -9,9 +9,9 @@ export const PracticalAISection: React.FC = () => {
       title: 'Smart WhatsApp Concierge',
       desc: 'An intelligent WhatsApp bot trained on your product catalog, service pricing, and store hours. Answers FAQs instantly and hands qualified leads directly to your phone.',
       benefit: 'Handles inquiries 24/7 without manual delays.',
-      accent: 'border-t-4 border-t-emerald-600',
-      iconColor: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-      tagColor: 'text-emerald-800 bg-emerald-50 border-emerald-200',
+      accent: 'border-t-4 border-t-cyan-500',
+      iconColor: 'bg-cyan-50 text-cyan-700 border-cyan-200',
+      tagColor: 'text-cyan-800 bg-cyan-50 border-cyan-200',
     },
     {
       icon: 'receipt_long',
@@ -40,10 +40,10 @@ export const PracticalAISection: React.FC = () => {
 
       {/* Header */}
       <div className="max-w-2xl mb-12">
-        <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-emerald-800 font-bold mb-3 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">
+        <span className="inline-block font-mono text-[11px] uppercase tracking-widest text-blue-800 font-bold mb-3 bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">
           Zero-Hype Implementations
         </span>
-        <h2 className="font-headline-xl text-3xl sm:text-4xl text-slate-900 font-bold mt-1 leading-tight">
+        <h2 className="font-headline-xl text-3xl sm:text-4xl text-[#0b183b] font-bold mt-1 leading-tight">
           AI that saves hours of real work — not marketing gimmicks.
         </h2>
         <p className="font-body-md text-sm sm:text-base text-slate-600 mt-2 leading-relaxed">
@@ -79,7 +79,7 @@ export const PracticalAISection: React.FC = () => {
             </div>
             
             <div className="mt-6 p-3.5 bg-slate-50 rounded-xl border border-slate-200/80 font-mono text-xs text-slate-800">
-              <span className="text-emerald-700 font-bold">Outcome: </span>
+              <span className="text-blue-700 font-bold">Outcome: </span>
               {uc.benefit}
             </div>
           </motion.div>
